@@ -91,4 +91,5 @@ rmarkdown::render("Supplementary_figures.Rmd")
 * **License:** Released under the MIT License (see `LICENSE`).
 
 If you use this software or methodology in your research, please cite it via the **"Cite this repository"** button on GitHub (powered by `CITATION.cff`) or the archived Zenodo DOI:
-> [Dit Efternavn], [Dine Initialer]., & Bak, F. (2026). *Machine Learning and SHAP-based Biomarker Identification Pipeline for Root Microbiome Growth Stage and Legacy Analysis*. GitHub / Zenodo. DOI: `[Indsæt Zenodo DOI ved release]`
+>Jørgensen, T. M., & Bak, F. (2026). *Machine Learning and SHAP-based Pipeline for Identifying Bacterial Indicator Taxa of Soil Legacy Effects and Growth Stages in the Wheat Root Microbiome*. GitHub / Zenodo. https://github.com
+
