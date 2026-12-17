@@ -70,7 +70,7 @@ bash run_legacy_analysis.sh Input_files/phyloseq_genus.rds block "1,3" "2,4"
 ### 3. Supplementary Figures & Statistical Robustness
 To generate the supplementary validation figures and confidence interval evaluations:
 ```r
-rmarkdown::render("Supplementary_figures.Rmd")
+rmarkdown::render("Figures/Supplementary_figures.Rmd")
 ```
 
 ---
