@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical pipeline in your research, please cite it using the metadata below."
+title: "Machine Learning and SHAP-based Pipeline for Identifying Bacterial Indicator Taxa of Soil Legacy Effects and Growth Stages in the Wheat Root Microbiome"
+version: 1.0.0
+date-released: 2026-12-08
+url: "https://github.com/tmjq/Microbiome-ML-BiomarkerPipeline"
+license: MIT
+authors:
+  - family-names: "Jørgensen"
+    given-names: "Thomas Martini"
+    orcid: "https://orcid.org"
+    affiliation: "DTU Compute, Technical University of Denmark"
+  - family-names: "Bak"
+    given-names: "Frederik"
+    affiliation: "Department of Plant and Environmental Sciences, University of Copenhagen"
+keywords:
+  - wheat root microbiome
+  - soil legacy
+  - growth stages
+  - machine learning
+  - random forest
+  - shapley values
+  - SHAP
+  - indicator taxa
+  - biomarker discovery
+  - R
+  - Python
+
