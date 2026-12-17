@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or analytical pipeline in your research, please cite it using the metadata below."
 title: "Machine Learning and SHAP-based Pipeline for Identifying Bacterial Indicator Taxa of Soil Legacy Effects and Growth Stages in the Wheat Root Microbiome"
-version: 1.0.0
+version: 1.0.2
+doi: "10.5281/zenodo.25337236"
 date-released: 2026-12-08
 url: "https://github.com/tmjq/Microbiome-ML-BiomarkerPipeline"
 license: MIT
