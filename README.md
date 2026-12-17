@@ -5,7 +5,7 @@
 **License:** MIT License 
 
 ## Overview
-This repository contains the complete R and Python machine learning and statistical pipeline (>3,100 lines of custom code) developed to identify, rank, and statistically validate microbial indicator taxa (biomarkers) associated with plant growth stages and historical fertilizer treatments (*legacy analysis*) in root microbiome data.
+This repository contains the complete R and Python machine learning and statistical pipeline developed to identify, rank, and statistically validate microbial indicator taxa (biomarkers) associated with plant growth stages and historical fertilizer treatments (*legacy analysis*) in root microbiome data.
 
 Both analytical workflows follow a modular 3-step architecture orchestrated by master Bash scripts:
 1. **Step 01 (R):** Prepares cross-validation training and test folds from `phyloseq` objects.
