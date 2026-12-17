@@ -19,7 +19,6 @@ Both analytical workflows follow a modular 3-step architecture orchestrated by m
 ```text
 ├── run_growth_stage_analysis.sh   # Master pipeline script for growth stage biomarker analysis (Steps 01 -> 02 -> 03)
 ├── run_legacy_analysis.sh         # Master pipeline script for fertilization legacy biomarker analysis (Steps 01 -> 02 -> 03)
-├── Supplementary_figures.Rmd      # R Markdown script for supplementary figures and statistical robustness tests (CIs)
 ├── src/
 │   ├── r/
 │   │   ├── 01_generate_growth_stage_datasets.r       # Step 1 (Growth stage): Train/test fold generation
@@ -36,7 +35,7 @@ Both analytical workflows follow a modular 3-step architecture orchestrated by m
 ├── Outputs/                       # Model performance metrics, SHAP outputs, and ranked biomarker lists
 ├── Figures/                       # Publication-ready main and supplementary figures
 ├── CITATION.cff                   # Citation metadata for GitHub and Zenodo DOI archiving
-└── LICENSE                        # MIT License (Copyright (c) 2026 BakDK)
+└── LICENSE                        # MIT License 
 ```
 
 ---
@@ -91,5 +90,6 @@ rmarkdown::render("Supplementary_figures.Rmd")
 * **License:** Released under the MIT License (see `LICENSE`).
 
 If you use this software or methodology in your research, please cite it via the **"Cite this repository"** button on GitHub (powered by `CITATION.cff`) or the archived Zenodo DOI:
->Jørgensen, T. M., & Bak, F. (2026). *Machine Learning and SHAP-based Pipeline for Identifying Bacterial Indicator Taxa of Soil Legacy Effects and Growth Stages in the Wheat Root Microbiome*. GitHub / Zenodo. https://github.com
+>Jørgensen, T. M., & Bak, F. (2026). Machine Learning and SHAP-based Pipeline for Identifying Bacterial Indicator Taxa of Soil Legacy Effects and Growth Stages in the Wheat Root Microbiome. GitHub / Zenodo. https://github.com/tmjq/Microbiome-ML-BiomarkerPipeline | DOI: https://doi.org/10.5281/zenodo.25337236
+
 
